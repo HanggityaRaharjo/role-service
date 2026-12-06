@@ -1,0 +1,56 @@
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Go Build
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go Workspace
+go.work
+go.work.sum
+
+# Test & Coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# IDE - VS Code
+.vscode/
+!.vscode/extensions.json
+
+# IDE - JetBrains
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.swp
+*.bak
+
+# Vendor (if dependencies are not committed)
+# /vendor/
